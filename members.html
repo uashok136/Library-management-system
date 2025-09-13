@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Library - Members</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="members">
+  <nav class="nav">
+    <div class="brand">MyLibrary</div>
+    <input id="search-members" placeholder="Search members..." />
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="members.html">Members</a>
+      <a href="issue.html">Issue/Return</a>
+      <button id="theme-toggle-3">Toggle Dark</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Members</h1>
+
+    <section class="form-section">
+      <h3 id="mform-title">Add Member</h3>
+      <form id="member-form">
+        <input type="hidden" id="member-id" />
+        <label>Name<input id="member-name" required></label>
+        <label>Email<input id="member-email" type="email"></label>
+        <label>Phone<input id="member-phone"></label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Save Member</button>
+          <button type="button" id="member-clear" class="btn ghost">Clear</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h3>Member List</h3>
+      <div id="members-list" class="table"></div>
+    </section>
+
+    <footer>
+      <p>Manage member details and use them while issuing books.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

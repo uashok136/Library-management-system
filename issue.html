@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Library - Issue / Return</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="issue">
+  <nav class="nav">
+    <div class="brand">MyLibrary</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="members.html">Members</a>
+      <a href="issue.html">Issue/Return</a>
+      <button id="theme-toggle-4">Toggle Dark</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <h1>Issue / Return Books</h1>
+
+    <section class="form-section">
+      <form id="issue-form">
+        <label>Member
+          <select id="issue-member"></select>
+        </label>
+        <label>Book
+          <select id="issue-book"></select>
+        </label>
+        <label>Issue Date<input id="issue-date" type="date" required></label>
+        <label>Due Date<input id="due-date" type="date" required></label>
+        <div class="form-actions">
+          <button class="btn" type="submit">Issue Book</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h3>Issued Books</h3>
+      <div id="issues-list" class="table"></div>
+    </section>
+
+    <footer>
+      <p>Issued records show issue date and due date. Use Return to mark returned.</p>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
